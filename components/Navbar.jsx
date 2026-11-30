@@ -40,11 +40,17 @@ const Navbar = ({ setIsOpen }) => {
         <div className="flex items-center justify-between h-[55px] md:h-[65px]">
 
           {/* Logo (Left Side) */}
-          <a href="#home" className="flex items-center shrink-0">
+          <a href="#home" className="flex items-center gap-2.5 sm:gap-3.5 shrink-0">
             <img
               src={logoImages.main}
-              alt="Aroha by PS Group, New Launch Projects in Newtown Action Area II "
-              style={{ height: 'clamp(43px, 6vw, 57px)', width: 'auto', objectFit: 'contain' }}
+              alt="Aroha by PS Group, New Launch Projects in Newtown Action Area II"
+              className="h-[34px] sm:h-[44px] md:h-[50px] w-auto object-contain"
+            />
+            <span className="h-6 sm:h-8 w-[1px] bg-gray-300 shrink-0" aria-hidden="true" />
+            <img
+              src={logoImages.alt}
+              alt="PropTiger Aurum"
+              className="h-[32px] sm:h-[42px] md:h-[48px] w-auto object-contain"
             />
           </a>
 

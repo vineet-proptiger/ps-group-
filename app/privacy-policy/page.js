@@ -27,8 +27,18 @@ export default function PrivacyPolicy() {
         <div className="h-0.5 w-full" style={{ background: `linear-gradient(90deg, var(--color-gold), var(--color-gold-light), var(--color-gold))` }}></div>
 
         <div className="container mx-auto px-4 md:px-8 flex items-center justify-between h-[80px]">
-          <Link href="/" className="flex items-center">
-            <img src={logoImages.main} alt={PROJECT_NAME} style={{ height: 'clamp(38px, 6vw, 54px)', width: 'auto', objectFit: 'contain' }} />
+          <Link href="/" className="flex items-center gap-2.5 sm:gap-3.5">
+            <img
+              src={logoImages.main}
+              alt={PROJECT_NAME}
+              className="h-[34px] sm:h-[44px] md:h-[50px] w-auto object-contain"
+            />
+            <span className="h-6 sm:h-8 w-[1px] bg-gray-300 shrink-0" aria-hidden="true" />
+            <img
+              src={logoImages.alt}
+              alt="PropTiger Aurum"
+              className="h-[32px] sm:h-[42px] md:h-[48px] w-auto object-contain"
+            />
           </Link>
           <Link
             href="/"
